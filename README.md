@@ -1,8 +1,17 @@
 # my-react-router
 
 [React Router (v6)](https://reactrouter.com/) の練習。
+⇒ v8に更新した。
 
-viteでts
+vite で ts
+
+## 実行
+
+```sh
+pnpm i
+pnpm run dev
+pnpm run build && pnpm run preview
+```
 
 ## 参考
 
